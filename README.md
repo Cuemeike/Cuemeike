@@ -15,7 +15,7 @@
 ![Java](https://img.shields.io/badge/Java%20Spring%20Boot-实战中-6DB33F?logo=springboot&logoColor=white)
 
 **前端与小程序**
-![微信小程序](https://img.shields.io/badge/微信小程序-原生开发-07C160?logo=wechat&logoColor=white)
+![微信小程序](https://img.shields.io/badge/微信小程序-原生开发·掌握-07C160?logo=wechat&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-熟练-F7DF1E?logo=javascript&logoColor=black)
 
 **数据与运维**
