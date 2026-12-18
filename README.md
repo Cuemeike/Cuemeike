@@ -9,13 +9,21 @@
 
 ## 🛠 技术栈
 
-```
-Python (Django / DRF)   ████████████░░░░  熟练
-微信小程序 (原生)         ████████████░░░░  熟练
-MySQL / Redis           ███████████░░░░░  熟练
-Java (Spring Boot)      ████████░░░░░░░░  掌握基础，实战中
-Linux / Nginx 部署      ████████░░░░░░░░  掌握
-```
+**后端**
+![Python](https://img.shields.io/badge/Python-熟练-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django%20%2B%20DRF-熟练-092E20?logo=django&logoColor=white)
+![Java](https://img.shields.io/badge/Java%20Spring%20Boot-实战中-6DB33F?logo=springboot&logoColor=white)
+
+**前端与小程序**
+![微信小程序](https://img.shields.io/badge/微信小程序-原生开发-07C160?logo=wechat&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-熟练-F7DF1E?logo=javascript&logoColor=black)
+
+**数据与运维**
+![MySQL](https://img.shields.io/badge/MySQL-熟练-4479A1?logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-熟练-FF4438?logo=redis&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-部署实践-009639?logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-掌握-333?logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-熟练-F05032?logo=git&logoColor=white)
 
 ## 🌟 精选项目
 
